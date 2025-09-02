@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Listing • Filter & Sort</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="header">
+    <a class="back" href="../../index.html">← Back to Portfolio</a>
+    <h1>Products</h1>
+  </header>
+
+  <main class="container">
+    <aside class="sidebar">
+      <div class="block">
+        <h3>Search</h3>
+        <input id="search" type="text" placeholder="Product name…"/>
+      </div>
+
+      <div class="block">
+        <h3>Categories</h3>
+        <label><input type="checkbox" value="Electronics" class="cat"> Electronics</label>
+        <label><input type="checkbox" value="Home" class="cat"> Home</label>
+        <label><input type="checkbox" value="Fashion" class="cat"> Fashion</label>
+      </div>
+
+      <div class="block">
+        <h3>Price (₹)</h3>
+        <input type="range" id="price" min="0" max="5000" step="50" value="5000"/>
+        <div class="muted">Up to: <span id="priceVal">5000</span></div>
+      </div>
+
+      <div class="block">
+        <h3>Sort By</h3>
+        <select id="sort">
+          <option value="">Default</option>
+          <option value="price-asc">Price: Low → High</option>
+          <option value="price-desc">Price: High → Low</option>
+          <option value="rating-desc">Rating: High → Low</option>
+        </select>
+      </div>
+
+      <div class="block">
+        <button id="clear">Clear Filters</button>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div id="count" class="muted"></div>
+      <div id="grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Client‑side filtering and sorting with vanilla JS.</small>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
